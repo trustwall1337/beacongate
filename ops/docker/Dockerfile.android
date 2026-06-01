@@ -30,7 +30,7 @@
 # Rosetta. Without this directive, the JDK base would pull the
 # aarch64 variant on M-series Macs and the x86_64 NDK clang would
 # fail to dynamic-link.
-FROM --platform=linux/amd64 eclipse-temurin:17-jdk-jammy AS android-base
+FROM --platform=linux/amd64 eclipse-temurin:25-jdk-jammy AS android-base
 
 ENV ANDROID_HOME=/opt/android-sdk \
     ANDROID_NDK_HOME=/opt/android-sdk/ndk/26.1.10909125 \
